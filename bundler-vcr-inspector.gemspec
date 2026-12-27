@@ -1,10 +1,6 @@
-# frozen_string_literal: true
-
-require_relative "lib/bundler/vcr/inspector/version"
-
 Gem::Specification.new do |spec|
   spec.name          = "bundler-vcr-inspector"
-  spec.version       = Bundler::Vcr::Inspector::VERSION
+  spec.version       = "0.1.2"
   spec.authors       = ["Ndivhuwo"]
   spec.email         = ["ndivhuwoj21@gmail.com"]
 
@@ -19,9 +15,7 @@ Gem::Specification.new do |spec|
   spec.metadata["changelog_uri"] = "#{spec.homepage}/blob/main/CHANGELOG.md"
   spec.metadata["rubygems_mfa_required"] = "true"
 
-  spec.files = Dir.chdir(__dir__) do
-    Dir["{lib,bin}/**/*", "LICENSE*", "README*", "bundler-vcr-inspector.gemspec"]
-  end
+  spec.files         = Dir["{lib,bin}/**/*", "LICENSE*", "README*", "bundler-vcr-inspector.gemspec"].reject { |f| File.directory?(f) }
   spec.bindir        = "bin"
   spec.executables   = ["bundler-vcr-inspector"]
   spec.require_paths = ["lib"]
