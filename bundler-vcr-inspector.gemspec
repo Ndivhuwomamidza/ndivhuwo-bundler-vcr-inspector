@@ -6,7 +6,7 @@ Gem::Specification.new do |spec|
 
   spec.summary       = "Audit, simulate, and inspect Ruby Bundler VCR test cassettes"
   spec.description   = "An offline network analyzer and dependency resolver simulator for Ruby Bundler real-world VCR test suites. Identifies redundant lookups, validates pairing integrity, and generates minimal air-gapped mirror manifests."
-  spec.homepage      = "https://github.com/ndivhuwo/bundler-vcr-inspector"
+  spec.homepage      = "https://github.com/Ndivhuwomamidza/ndivhuwo-bundler-vcr-inspector"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 3.0.0"
 
