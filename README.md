@@ -125,9 +125,4 @@ The gem is available as open source under the terms of the MIT License.
 Code
 ---
 
-### How to Apply It on GitHub
 
-1. Open your repository in your browser:  
-   👉 **[https://github.com/Ndivhuwomamidza/ndivhuwo-bundler-vcr-inspector](https://github.com/Ndivhuwomamidza/ndivhuwo-bundler-vcr-inspector)**
-2. Click on `README.md` → click the pencil icon (**Edit this file**).
-3. Paste the markdown content above and click **Commit changes**.
